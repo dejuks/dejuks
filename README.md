@@ -20,7 +20,7 @@
 
 ---
 
-## ⚙️ Tech Stack (Animated Icons)
+## ⚙️ Tech Stack
 
 <p align="center">
 
@@ -67,7 +67,7 @@ Fingerprint login system using Futronic SDK + Laravel + C#.
 
 ---
 
-## 🔥 Contribution Activity (Snake Animation)
+## 🔥 Contribution Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
@@ -99,7 +99,7 @@ Fingerprint login system using Futronic SDK + Laravel + C#.
   <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" />
 </a>
 
-<a href="#">
+<a href="https://www.youtube.com/@dejutech">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube" />
 </a>
 
